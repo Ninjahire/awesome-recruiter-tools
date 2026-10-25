@@ -77,6 +77,7 @@ Tools that use AI to automate sourcing, screening, scheduling, and candidate eng
 - **[Ollama](https://ollama.ai)** — Run LLMs locally for candidate screening, resume parsing, and outreach drafting. Free and open source.
 - **[LangChain](https://langchain.com)** — Framework for building AI-powered recruiting workflows. Free open-source.
 - **[PromptLayer](https://promptlayer.com)** — Log, search, and evaluate AI prompts for recruiting. Free tier available.
+- **[Flowmingo](https://flowmingo.ai/?utm_source=dir26-ninjahirerecruitertools)** — A free yet powerful AI interviewer & ATS that brings its own candidates, built for BPOs, recruitment agencies, staffing firms and high-volume hiring teams. Free plan, no credit card.
 
 ## Candidate Sourcing
 
