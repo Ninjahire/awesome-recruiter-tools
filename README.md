@@ -231,6 +231,7 @@ Free job boards and aggregators to post open roles.
 For building custom recruiting workflows and integrations.
 
 - **[NinjaHire MCP Server](https://ninjahire.co)** — MCP server for autonomous recruiting workflows. Use with Claude, GPT, or any LLM.
+- **[FairValid](https://fairvalid.com)** — Email verification for outreach lists via web, REST API or MCP; account required, 300 shared free workspace credits/month, then paid credits.
 - **[Greenhouse API](https://developers.greenhouse.io)** — ATS API for custom integrations. Free with Greenhouse subscription.
 - **[Lever API](https://hire.lever.co/developer)** — ATS API. Free with Lever subscription.
 - **[Workable API](https://workable.com/api)** — ATS and sourcing API. Free with Workable subscription.
