@@ -85,6 +85,7 @@ Tools that use AI to automate sourcing, screening, scheduling, and candidate eng
 - **[Hunter.io](https://hunter.io)** — Email finder for outreach. Free tier: 25 searches/month.
 - **[RocketReach](https://rocketreach.co)** — Multi-channel contact data. Free tier: 5 lookups/month.
 - **[Apollo.io](https://apollo.io)** — B2B contact database with email sequences. Free tier: 50 emails/month.
+- **[Graviola](https://graviola.dev/product)** — Professional people search for recruiting and sales workflows, with candidate projects and hosted MCP and REST API access. Free tier: $0; Pro is $40 per workspace/month or $348 per workspace/year ($29/month equivalent). OAuth or workspace API key.
 - **[Clearbit Connect](https://clearbit.com/connect)** — Gmail extension to find candidate emails. Free.
 - **[GitHub](https://github.com)** — Source developers via public profiles, repos, and contributions. Free.
 - **[Wellfound (AngelList Talent)](https://wellfound.com)** — Startup talent sourcing. Free for recruiters.
