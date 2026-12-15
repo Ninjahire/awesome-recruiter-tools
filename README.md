@@ -77,6 +77,7 @@ Tools that use AI to automate sourcing, screening, scheduling, and candidate eng
 - **[Ollama](https://ollama.ai)** — Run LLMs locally for candidate screening, resume parsing, and outreach drafting. Free and open source.
 - **[LangChain](https://langchain.com)** — Framework for building AI-powered recruiting workflows. Free open-source.
 - **[PromptLayer](https://promptlayer.com)** — Log, search, and evaluate AI prompts for recruiting. Free tier available.
+- **[wa2agent](https://wa2agent.link)** — Hosted, read-only WhatsApp MCP server for the candidate chats you choose. Let Instinct or Muse flag interview changes and promised callbacks.
 
 ## Candidate Sourcing
 
