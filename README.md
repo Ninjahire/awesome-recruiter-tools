@@ -215,6 +215,7 @@ Free job boards and aggregators to post open roles.
 - **[STAR Interview Question Bank](https://github.com)** — Structured interview question library.
 - **[Greenhouse Interview Kit Templates](https://greenhouse.io/resources)** — Free interview scorecards.
 - **[Lever Interview Templates](https://lever.co/resources)** — Free structured interview guides.
+- **[Job Board Import Templates](https://howthtechnologyfactory.pro/guides/job-board-import-templates.html)** — Free CSV and XML examples for keeping same-title vacancies separate and checking closing dates before an import.
 
 ## Chrome Extensions
 
