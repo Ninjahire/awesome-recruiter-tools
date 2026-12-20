@@ -231,6 +231,7 @@ Free job boards and aggregators to post open roles.
 For building custom recruiting workflows and integrations.
 
 - **[NinjaHire MCP Server](https://ninjahire.co)** — MCP server for autonomous recruiting workflows. Use with Claude, GPT, or any LLM.
+- **[FundedThisWeek](https://fundedthisweek.com/data/)** — Daily U.S. SEC Form D startup funding API, Clay CSV, and MCP server with verified company domains and open Ashby/Greenhouse/Lever/Workable role counts. Free JSON/CSV previews & email-unlocked weekly CSV.
 - **[Greenhouse API](https://developers.greenhouse.io)** — ATS API for custom integrations. Free with Greenhouse subscription.
 - **[Lever API](https://hire.lever.co/developer)** — ATS API. Free with Lever subscription.
 - **[Workable API](https://workable.com/api)** — ATS and sourcing API. Free with Workable subscription.
