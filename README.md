@@ -138,6 +138,7 @@ Free job boards and aggregators to post open roles.
 - **[Otta](https://otta.com)** — Tech job board. Free for candidates and employers.
 - **[Pallet](https://pallet.xyz)** — Community-based job boards. Free tier.
 - **[Contra](https://contra.com)** — Freelance and contract talent. Free to post.
+-  **[RecruiterJobs.io](https://recruiterjobs.io/)** — Niche job board focused on technical, corporate, and executive recruiting roles with remote filters and advertised salary ranges.
 
 ## Boolean Search Tools
 
