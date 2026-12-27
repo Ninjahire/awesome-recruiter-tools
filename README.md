@@ -225,6 +225,7 @@ Free job boards and aggregators to post open roles.
 - **[Surfe](https://surfe.com)** — LinkedIn to CRM sync. Free trial.
 - **[Wiza](https://wiza.co)** — LinkedIn email extractor. Free: 20 credits/month.
 - **[ContactOut](https://contactout.com)** — Contact finder for LinkedIn. Free: 4 credits/day.
+- **[Cotton](https://www.heycotton.app/for/recruiters)** — AI assistant for agency recruiters in Chrome, beside LinkedIn and Gmail: shortlists with reasons, interview notes with no bot, drafted updates you send yourself. Free credits to start, then paid plans.
 
 ## APIs & Developer Tools
 
