@@ -143,6 +143,7 @@ Free job boards and aggregators to post open roles.
 
 - **[Boolean String Bank](https://booleanstringbank.com)** — Library of pre-built Boolean search strings. Free.
 - **[RecruitEm](https://recruitin.net)** — X-ray search builder for LinkedIn, GitHub, Twitter. Free.
+- **[clinko.ai](https://clinko.ai/en/tools/boolean-search-generator)** — Build a LinkedIn search from role titles and project experience, then broaden it if results are sparse. Free.
 - **[Hiretual X-Ray Search](https://hiretual.com)** — AI-assisted Boolean builder. Free tier.
 - **[Google X-Ray Search](https://google.com)** — `site:linkedin.com/in "software engineer" "San Francisco"` — Free.
 - **[Boolean Black Belt](https://booleanblackbelt.com)** — Learning resource for Boolean search. Free blog.
