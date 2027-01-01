@@ -237,6 +237,7 @@ For building custom recruiting workflows and integrations.
 - **[JazzHR API](https://jazzhr.com/api)** — ATS API. Free with JazzHR subscription.
 - **[LinkedIn Talent Solutions API](https://docs.microsoft.com/linkedin)** — Sourcing and job posting API. Partner access required.
 - **[Indeed API](https://opensource.indeedeng.io)** — Job posting and sourcing. Partner access required.
+- The **[Jobs API](https://thejobsapi.com)** lets recruiters compare openings by title and city via [MCP](https://github.com/thejobsapi/mcp-server). Try 500 US postings without a key. Live searches require an API key.
 
 ---
 
